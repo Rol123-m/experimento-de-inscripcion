@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen Semana 1 - Griego Koiné</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/examen.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-clipboard-check"></i>
+                <h1>Examen Semana 1 <span>Introducción al Griego Koiné</span></h1>
+            </div>
+            <nav class="nav">
+                <a href="semana1.html"><i class="fas fa-arrow-left"></i> Volver</a>
+                <a href="#" id="user-menu">
+                    <i class="fas fa-user-circle"></i>
+                    <span id="user-name"></span>
+                </a>
+            </nav>
+        </header>
+
+        <!-- Información del examen -->
+        <div class="exam-info">
+            <div class="exam-header-card">
+                <div class="exam-title">
+                    <h2>Examen Final - Semana 1</h2>
+                    <p>Demuestra lo que has aprendido esta semana</p>
+                </div>
+                <div class="exam-stats">
+                    <div class="stat">
+                        <i class="fas fa-question-circle"></i>
+                        <span>10 Preguntas</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-clock"></i>
+                        <span>20 Minutos</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-star"></i>
+                        <span>200 Puntos</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-percentage"></i>
+                        <span>70% para aprobar</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Temporizador -->
+            <div class="timer-container">
+                <div class="timer-circle">
+                    <svg width="120" height="120">
+                        <circle cx="60" cy="60" r="54" stroke="#eee" stroke-width="8" fill="none"></circle>
+                        <circle id="timer-progress" cx="60" cy="60" r="54" stroke="#3498db" stroke-width="8" 
+                                fill="none" stroke-linecap="round" transform="rotate(-90 60 60)"
+                                stroke-dasharray="339.292" stroke-dashoffset="0"></circle>
+                    </svg>
+                    <div class="timer-text">
+                        <span id="minutes">20</span>:<span id="seconds">00</span>
+                    </div>
+                </div>
+                <div class="timer-label">
+                    <i class="fas fa-hourglass-half"></i>
+                    <span>Tiempo restante</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Barra de progreso del examen -->
+        <div class="exam-progress">
+            <div class="progress-header">
+                <span>Progreso del examen</span>
+                <span id="current-question">1</span>/10
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="exam-progress-fill" style="width: 10%"></div>
+            </div>
+            <div class="question-dots">
+                <!-- Puntos para cada pregunta -->
+                <div class="dot active" data-question="1">1</div>
+                <div class="dot" data-question="2">2</div>
+                <div class="dot" data-question="3">3</div>
+                <div class="dot" data-question="4">4</div>
+                <div class="dot" data-question="5">5</div>
+                <div class="dot" data-question="6">6</div>
+                <div class="dot" data-question="7">7</div>
+                <div class="dot" data-question="8">8</div>
+                <div class="dot" data-question="9">9</div>
+                <div class="dot" data-question="10">10</div>
+            </div>
+        </div>
+
+        <!-- Contenedor de preguntas -->
+        <div class="questions-container" id="questions-container">
+            <!-- Las preguntas se cargan dinámicamente -->
+        </div>
+
+        <!-- Controles de navegación -->
+        <div class="exam-controls">
+            <button id="prev-question" class="btn-secondary" disabled>
+                <i class="fas fa-arrow-left"></i> Anterior
+            </button>
+            
+            <div class="question-actions">
+                <button id="mark-review" class="btn-mark">
+                    <i class="far fa-flag"></i> Marcar para revisar
+                </button>
+                <button id="clear-answer" class="btn-clear">
+                    <i class="fas fa-eraser"></i> Limpiar respuesta
+                </button>
+            </div>
+            
+            <button id="next-question" class="btn-primary">
+                Siguiente <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+
+        <!-- Modal de envío -->
+        <div id="submit-modal" class="modal">
+            <div class="modal-content submit-modal-content">
+                <div class="modal-header">
+                    <h2>¿Finalizar Examen?</h2>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="completion-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Respondidas</h4>
+                                <p id="answered-count">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="far fa-flag"></i>
+                            <div>
+                                <h4>Marcadas</h4>
+                                <p id="marked-count">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Tiempo usado</h4>
+                                <p id="time-used">00:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="warning-message">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <p>Una vez que envíes el examen, no podrás cambiar tus respuestas.</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-secondary close-modal">Seguir intentando</button>
+                    <button class="btn-primary" id="confirm-submit">Enviar Examen</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botón flotante de envío -->
+        <div class="floating-submit">
+            <button id="submit-exam" class="btn-submit-exam">
+                <i class="fas fa-paper-plane"></i> Enviar Examen
+            </button>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/progress.js"></script>
+    <script src="js/examen-semana1.js"></script>
+</body>
+</html>

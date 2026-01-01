@@ -1,0 +1,28 @@
+{
+  "examen": {
+    "id": "semana_1",
+    "titulo": "Examen Final - Semana 1",
+    "descripcion": "Examen que cubre todo el contenido de la primera semana del curso de Griego Koiné",
+    "duracion_minutos": 20,
+    "puntos_totales": 200,
+    "porcentaje_aprobacion": 70,
+    "instrucciones": [
+      "Tienes 20 minutos para completar el examen",
+      "Lee cuidadosamente cada pregunta",
+      "Para preguntas de selección múltiple, selecciona TODAS las opciones correctas",
+      "En preguntas de emparejamiento, arrastra cada término griego a su significado correspondiente",
+      "En preguntas de completar, escribe la palabra griega que falta",
+      "Puedes marcar preguntas para revisarlas después",
+      "Puedes navegar entre preguntas usando los botones o los puntos de navegación",
+      "Revisa todas tus respuestas antes de enviar el examen"
+    ],
+    "contenido_cubierto": [
+      "Alfabeto griego completo (24 letras)",
+      "Pronunciación del koiné",
+      "Vocabulario básico (θεός, κύριος, λόγος, πνεῦμα, ἀγάπη)",
+      "Juan 1:1 en griego original",
+      "Frecuencia de palabras en el NT",
+      "Conceptos básicos de gramática"
+    ]
+  }
+}

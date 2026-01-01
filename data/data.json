@@ -1,0 +1,12 @@
+{
+  "nombre": "Semana 1 - Griego Koiné",
+  "descripcion": "Material completo para la primera semana del curso",
+  "archivos": [
+    "semana1.html",
+    "semana1.js",
+    "game-week1.js",
+    "leccion.css",
+    "game.css"
+  ],
+  "instrucciones": "Copiar estos archivos a la estructura del proyecto creada anteriormente"
+}

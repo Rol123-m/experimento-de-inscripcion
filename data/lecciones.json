@@ -1,0 +1,49 @@
+{
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Introducción al Griego Koiné",
+      "level": "Griego I",
+      "lessons": [
+        {
+          "id": "w1l1",
+          "title": "El Alfabeto Griego",
+          "type": "lesson",
+          "duration": "25 min",
+          "points": 100,
+          "content": "Aprende las 24 letras del alfabeto griego...",
+          "video": "url_del_video",
+          "exercises": [
+            {
+              "question": "¿Cuál es la primera letra del alfabeto griego?",
+              "options": ["Alpha", "Beta", "Gamma", "Delta"],
+              "correct": 0
+            }
+          ]
+        },
+        {
+          "id": "w1l2",
+          "title": "Pronunciación Básica",
+          "type": "lesson",
+          "duration": "20 min",
+          "points": 80,
+          "content": "Aprende a pronunciar correctamente..."
+        },
+        {
+          "id": "w1l3",
+          "title": "Vocabulario Inicial",
+          "type": "vocabulary",
+          "duration": "15 min",
+          "points": 60,
+          "content": "Primeras 10 palabras en griego..."
+        }
+      ],
+      "game": {
+        "type": "matching",
+        "title": "Empareja el Alfabeto",
+        "points": 150
+      },
+      "exam": null
+    }
+  ]
+}

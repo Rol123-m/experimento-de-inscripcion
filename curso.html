@@ -1,0 +1,23 @@
+<!-- curso.html - Vista principal del curso -->
+<!-- Estructura similar a las anteriores, mostrando las lecciones organizadas -->
+
+<div class="course-view">
+    <div class="course-header">
+        <h2>Semana <span id="current-week-display">1</span></h2>
+        <div class="week-navigation">
+            <button id="prev-week"><i class="fas fa-chevron-left"></i></button>
+            <button id="next-week"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <div class="lessons-container">
+        <!-- Las lecciones se cargan dinámicamente -->
+        <div class="lessons-list" id="lessons-list"></div>
+        
+        <!-- Juego de la semana -->
+        <div class="weekly-game" id="weekly-game"></div>
+        
+        <!-- Examen de la semana (si aplica) -->
+        <div class="weekly-exam" id="weekly-exam"></div>
+    </div>
+</div>

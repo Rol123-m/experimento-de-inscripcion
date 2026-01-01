@@ -1,0 +1,975 @@
+/* leccion.css - Estilos específicos para lecciones */
+
+/* Progreso de la semana */
+.week-progress {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: var(--box-shadow);
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.progress-stats {
+    display: flex;
+    gap: 20px;
+}
+
+.progress-stats span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #666;
+    font-weight: 500;
+}
+
+.progress-stats i {
+    color: var(--secondary-color);
+}
+
+.progress-bar {
+    height: 12px;
+    background: var(--light-color);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--secondary-color), var(--griego-i));
+    border-radius: 6px;
+    transition: width 0.5s ease;
+}
+
+/* Lecciones en camino */
+.week-lessons {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: var(--box-shadow);
+}
+
+.lessons-path {
+    margin-top: 20px;
+}
+
+.lesson-node {
+    display: flex;
+    align-items: center;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: var(--border-radius);
+    border-left: 5px solid #ddd;
+    transition: var(--transition);
+    position: relative;
+}
+
+.lesson-node::before {
+    content: '';
+    position: absolute;
+    left: -15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: white;
+    border: 3px solid #ddd;
+    z-index: 1;
+}
+
+.lesson-node.completed {
+    background: #f8fff8;
+    border-left-color: var(--success-color);
+}
+
+.lesson-node.completed::before {
+    border-color: var(--success-color);
+    background: var(--success-color);
+}
+
+.lesson-node.current {
+    background: #f0f7ff;
+    border-left-color: var(--secondary-color);
+    animation: pulse-border 2s infinite;
+}
+
+.lesson-node.current::before {
+    border-color: var(--secondary-color);
+    background: var(--secondary-color);
+}
+
+.lesson-node.locked {
+    background: #f9f9f9;
+    border-left-color: #ddd;
+    opacity: 0.7;
+}
+
+.lesson-node.locked::before {
+    border-color: #ddd;
+    background: #ddd;
+}
+
+@keyframes pulse-border {
+    0% { border-left-color: var(--secondary-color); }
+    50% { border-left-color: #87d3ff; }
+    100% { border-left-color: var(--secondary-color); }
+}
+
+.node-icon {
+    width: 60px;
+    height: 60px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.lesson-node.completed .node-icon {
+    background: var(--success-color);
+    color: white;
+}
+
+.lesson-node.current .node-icon {
+    background: var(--secondary-color);
+    color: white;
+}
+
+.lesson-node.locked .node-icon {
+    background: #ddd;
+    color: #999;
+}
+
+.node-icon i {
+    font-size: 1.8rem;
+}
+
+.node-content {
+    flex: 1;
+}
+
+.node-content h3 {
+    margin-bottom: 8px;
+    color: var(--primary-color);
+}
+
+.node-content p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.lesson-meta {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.lesson-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.lesson-meta i {
+    color: var(--secondary-color);
+}
+
+.btn-start-lesson {
+    padding: 10px 20px;
+    border-radius: var(--border-radius);
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.lesson-node.completed .btn-start-lesson {
+    background: var(--success-color);
+    color: white;
+}
+
+.lesson-node.completed .btn-start-lesson:hover {
+    background: #27ae60;
+}
+
+.lesson-node.current .btn-start-lesson {
+    background: var(--secondary-color);
+    color: white;
+}
+
+.lesson-node.current .btn-start-lesson:hover {
+    background: #2980b9;
+    transform: translateY(-2px);
+}
+
+.lesson-node.locked .btn-start-lesson {
+    background: #ddd;
+    color: #999;
+    cursor: not-allowed;
+}
+
+.node-status {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    margin-left: 20px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.node-status i {
+    font-size: 1.5rem;
+}
+
+.lesson-node.completed .node-status i {
+    color: var(--success-color);
+}
+
+.lesson-node.current .node-status i {
+    color: var(--secondary-color);
+}
+
+.lesson-node.locked .node-status i {
+    color: #999;
+}
+
+/* Juego semanal */
+.weekly-game {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: var(--box-shadow);
+}
+
+.game-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.game-header h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary-color);
+}
+
+.game-badge {
+    background: linear-gradient(135deg, #f39c12, #e67e22);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.game-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+    padding: 25px;
+    border-radius: var(--border-radius);
+}
+
+.game-preview {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.game-icon {
+    width: 80px;
+    height: 80px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.game-icon i {
+    font-size: 2.5rem;
+    color: #e67e22;
+}
+
+.game-info h3 {
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.game-info p {
+    color: #666;
+    margin-bottom: 10px;
+    max-width: 500px;
+}
+
+.game-stats {
+    display: flex;
+    gap: 15px;
+}
+
+.game-stats span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.btn-play-game {
+    background: #e67e22;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-play-game:hover {
+    background: #d35400;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(230, 126, 34, 0.3);
+}
+
+/* Vocabulario semanal */
+.weekly-vocabulary {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: var(--box-shadow);
+}
+
+.vocab-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.vocab-header h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary-color);
+}
+
+.btn-practice-vocab {
+    background: var(--griego-i);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-practice-vocab:hover {
+    background: #2980b9;
+}
+
+.vocab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.vocab-card {
+    background: #f8f9fa;
+    border-radius: var(--border-radius);
+    padding: 20px;
+    transition: var(--transition);
+    border: 2px solid transparent;
+}
+
+.vocab-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--secondary-color);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.vocab-greek {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    text-align: center;
+    font-family: 'Noto Sans', sans-serif;
+}
+
+.vocab-info {
+    text-align: center;
+}
+
+.vocab-transliteration {
+    font-size: 1.1rem;
+    color: var(--griego-i);
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.vocab-meaning {
+    font-size: 1.2rem;
+    color: var(--dark-color);
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.vocab-frequency {
+    font-size: 0.9rem;
+    color: #666;
+    background: #e9ecef;
+    padding: 3px 10px;
+    border-radius: 12px;
+    display: inline-block;
+}
+
+/* Examen semanal */
+.weekly-exam {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: var(--box-shadow);
+}
+
+.weekly-exam.locked {
+    opacity: 0.8;
+    position: relative;
+}
+
+.weekly-exam.locked::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: var(--border-radius);
+}
+
+.exam-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.exam-header h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary-color);
+}
+
+.exam-badge {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.exam-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+    padding: 25px;
+    border-radius: var(--border-radius);
+    position: relative;
+    z-index: 1;
+}
+
+.exam-icon {
+    width: 80px;
+    height: 80px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.exam-icon i {
+    font-size: 2.5rem;
+    color: #e74c3c;
+}
+
+.exam-info {
+    flex: 1;
+    margin-left: 20px;
+}
+
+.exam-info h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.exam-info p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.exam-requirements {
+    list-style: none;
+    padding: 0;
+}
+
+.exam-requirements li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    color: #666;
+}
+
+.exam-requirements .fa-check {
+    color: var(--success-color);
+}
+
+.exam-requirements .fa-times {
+    color: #e74c3c;
+}
+
+.btn-take-exam {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-take-exam:disabled {
+    background: #ddd;
+    color: #999;
+    cursor: not-allowed;
+}
+
+.btn-take-exam:not(:disabled):hover {
+    background: #c0392b;
+    transform: translateY(-2px);
+}
+
+/* Modal para lecciones */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.modal-content {
+    background: white;
+    border-radius: var(--border-radius);
+    width: 90%;
+    max-width: 900px;
+    margin: 50px auto;
+    max-height: 90vh;
+    overflow-y: auto;
+    animation: modalAppear 0.3s ease;
+}
+
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-header {
+    padding: 25px 30px;
+    border-bottom: 2px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    background: white;
+    z-index: 1;
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+}
+
+.modal-header h2 {
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.close-modal {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #999;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: var(--transition);
+}
+
+.close-modal:hover {
+    background: #f8f9fa;
+    color: #333;
+}
+
+.modal-body {
+    padding: 30px;
+}
+
+/* Estilos para el contenido de lecciones dentro del modal */
+.lesson-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.lesson-intro {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: var(--border-radius);
+    border-left: 4px solid var(--secondary-color);
+}
+
+.lesson-section {
+    margin-bottom: 40px;
+}
+
+.lesson-section h3 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #eee;
+}
+
+.alphabet-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.alphabet-table th {
+    background: var(--secondary-color);
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.alphabet-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.alphabet-table tr:hover {
+    background: #f8f9fa;
+}
+
+.alphabet-table .greek-letter {
+    font-size: 1.5rem;
+    font-weight: 700;
+    font-family: 'Noto Sans', sans-serif;
+    color: var(--primary-color);
+}
+
+.vocabulary-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.vocab-item {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    transition: var(--transition);
+}
+
+.vocab-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.vocab-greek-large {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+    font-family: 'Noto Sans', sans-serif;
+}
+
+.vocab-transliteration {
+    color: var(--griego-i);
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.vocab-pronunciation {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.vocab-meaning {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.vocab-references {
+    font-size: 0.85rem;
+    color: #777;
+}
+
+.bible-verse {
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: var(--border-radius);
+    margin: 25px 0;
+    border-left: 4px solid var(--griego-ii);
+}
+
+.verse-greek {
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    font-family: 'Noto Sans', sans-serif;
+    line-height: 1.6;
+}
+
+.verse-transliteration {
+    color: #666;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.verse-translation {
+    font-size: 1.2rem;
+    color: #333;
+    padding: 15px;
+    background: white;
+    border-radius: var(--border-radius);
+    border-left: 4px solid var(--secondary-color);
+}
+
+.exercise-container {
+    margin: 30px 0;
+    padding: 25px;
+    background: #f8f9fa;
+    border-radius: var(--border-radius);
+}
+
+.exercise-question {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.exercise-options {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.option-btn {
+    padding: 15px 20px;
+    background: white;
+    border: 2px solid #eee;
+    border-radius: var(--border-radius);
+    text-align: left;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 1rem;
+}
+
+.option-btn:hover {
+    border-color: var(--secondary-color);
+    background: #f0f7ff;
+}
+
+.option-btn.correct {
+    border-color: var(--success-color);
+    background: #d4edda;
+    color: #155724;
+}
+
+.option-btn.wrong {
+    border-color: #f5c6cb;
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.exercise-feedback {
+    padding: 15px;
+    border-radius: var(--border-radius);
+    margin-top: 15px;
+    display: none;
+}
+
+.exercise-feedback.correct {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.exercise-feedback.incorrect {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.lesson-complete {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(135deg, #f8fff8 0%, #e8f5e8 100%);
+    border-radius: var(--border-radius);
+    margin-top: 30px;
+}
+
+.lesson-complete i {
+    font-size: 4rem;
+    color: var(--success-color);
+    margin-bottom: 20px;
+}
+
+.lesson-complete h3 {
+    color: var(--success-color);
+    margin-bottom: 15px;
+}
+
+.lesson-complete p {
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+}
+
+.btn-complete-lesson {
+    background: var(--success-color);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: var(--border-radius);
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 auto;
+}
+
+.btn-complete-lesson:hover {
+    background: #27ae60;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(46, 204, 113, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .lesson-node {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+    
+    .node-icon {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+    
+    .node-status {
+        margin-left: 0;
+        margin-top: 15px;
+    }
+    
+    .game-card,
+    .exam-card {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .game-preview,
+    .exam-icon {
+        width: 100%;
+        justify-content: flex-start;
+    }
+    
+    .vocab-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .modal-content {
+        width: 95%;
+        margin: 20px auto;
+    }
+    
+    .alphabet-table {
+        font-size: 0.9rem;
+    }
+    
+    .alphabet-table .greek-letter {
+        font-size: 1.2rem;
+    }
+}

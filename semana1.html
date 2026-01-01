@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 1 - Introducción al Griego Koiné</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/leccion.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-book-bible"></i>
+                <h1>Semana 1 <span>Introducción al Griego Koiné</span></h1>
+            </div>
+            <nav class="nav">
+                <a href="dashboard.html"><i class="fas fa-arrow-left"></i> Volver</a>
+                <a href="#" id="user-menu">
+                    <i class="fas fa-user-circle"></i>
+                    <span id="user-name"></span>
+                </a>
+                <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Salir</a>
+            </nav>
+        </header>
+
+        <!-- Progreso de la semana -->
+        <div class="week-progress">
+            <div class="progress-header">
+                <h2>Tu Progreso - Semana 1</h2>
+                <div class="progress-stats">
+                    <span class="points"><i class="fas fa-star"></i> <span id="week-points">0</span> puntos</span>
+                    <span class="completed"><i class="fas fa-check-circle"></i> <span id="completed-count">0</span>/4 completado</span>
+                </div>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="week-progress-fill" style="width: 0%"></div>
+            </div>
+        </div>
+
+        <!-- Lecciones de la semana -->
+        <div class="week-lessons">
+            <h2>Lecciones de esta Semana</h2>
+            <div class="lessons-path">
+                <!-- Lección 1 -->
+                <div class="lesson-node completed" id="lesson-1">
+                    <div class="node-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <div class="node-content">
+                        <h3>1. El Alfabeto Griego</h3>
+                        <p>Aprende las 24 letras del alfabeto original</p>
+                        <div class="lesson-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 25 min</span>
+                            <span class="points"><i class="fas fa-star"></i> 100 puntos</span>
+                        </div>
+                        <button class="btn-start-lesson" data-lesson="1" data-status="completed">
+                            <i class="fas fa-play-circle"></i> Repasar Lección
+                        </button>
+                    </div>
+                    <div class="node-status">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Completada</span>
+                    </div>
+                </div>
+
+                <!-- Lección 2 -->
+                <div class="lesson-node current" id="lesson-2">
+                    <div class="node-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="node-content">
+                        <h3>2. Primeras Palabras en Griego</h3>
+                        <p>Vocabulario básico del Nuevo Testamento</p>
+                        <div class="lesson-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 20 min</span>
+                            <span class="points"><i class="fas fa-star"></i> 80 puntos</span>
+                        </div>
+                        <button class="btn-start-lesson" data-lesson="2" data-status="current">
+                            <i class="fas fa-play-circle"></i> Comenzar Lección
+                        </button>
+                    </div>
+                    <div class="node-status">
+                        <i class="fas fa-unlock"></i>
+                        <span>Disponible</span>
+                    </div>
+                </div>
+
+                <!-- Lección 3 -->
+                <div class="lesson-node locked" id="lesson-3">
+                    <div class="node-icon">
+                        <i class="fas fa-bible"></i>
+                    </div>
+                    <div class="node-content">
+                        <h3>3. Juan 1:1 en Griego Original</h3>
+                        <p>Tu primer versículo bíblico en griego</p>
+                        <div class="lesson-meta">
+                            <span class="duration"><i class="fas fa-clock"></i> 30 min</span>
+                            <span class="points"><i class="fas fa-star"></i> 120 puntos</span>
+                        </div>
+                        <button class="btn-start-lesson" data-lesson="3" data-status="locked" disabled>
+                            <i class="fas fa-lock"></i> Bloqueada
+                        </button>
+                    </div>
+                    <div class="node-status">
+                        <i class="fas fa-lock"></i>
+                        <span>Bloqueada</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Juego de la semana -->
+        <div class="weekly-game">
+            <div class="game-header">
+                <h2><i class="fas fa-gamepad"></i> Juego de la Semana</h2>
+                <span class="game-badge">+150 puntos</span>
+            </div>
+            <div class="game-card">
+                <div class="game-preview">
+                    <div class="game-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="game-info">
+                        <h3>Memoria del Alfabeto</h3>
+                        <p>Encuentra las parejas de letras griegas y sus nombres. ¡Practica mientras juegas!</p>
+                        <div class="game-stats">
+                            <span><i class="fas fa-clock"></i> ~10 min</span>
+                            <span><i class="fas fa-trophy"></i> Dificultad: Fácil</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn-play-game" id="play-game">
+                    <i class="fas fa-play"></i> Jugar Ahora
+                </button>
+            </div>
+        </div>
+
+        <!-- Vocabulario de la semana -->
+        <div class="weekly-vocabulary">
+            <div class="vocab-header">
+                <h2><i class="fas fa-book"></i> Vocabulario de la Semana</h2>
+                <button class="btn-practice-vocab" id="practice-vocab">
+                    <i class="fas fa-dumbbell"></i> Practicar
+                </button>
+            </div>
+            <div class="vocab-grid">
+                <!-- Palabras cargadas dinámicamente -->
+                <div class="vocab-card">
+                    <div class="vocab-greek">θεός</div>
+                    <div class="vocab-info">
+                        <div class="vocab-transliteration">theós</div>
+                        <div class="vocab-meaning">Dios</div>
+                        <div class="vocab-frequency">1,317 apariciones</div>
+                    </div>
+                </div>
+                <div class="vocab-card">
+                    <div class="vocab-greek">κύριος</div>
+                    <div class="vocab-info">
+                        <div class="vocab-transliteration">kýrios</div>
+                        <div class="vocab-meaning">Señor</div>
+                        <div class="vocab-frequency">717 apariciones</div>
+                    </div>
+                </div>
+                <div class="vocab-card">
+                    <div class="vocab-greek">λόγος</div>
+                    <div class="vocab-info">
+                        <div class="vocab-transliteration">lógos</div>
+                        <div class="vocab-meaning">palabra, verbo</div>
+                        <div class="vocab-frequency">330 apariciones</div>
+                    </div>
+                </div>
+                <div class="vocab-card">
+                    <div class="vocab-greek">πνεῦμα</div>
+                    <div class="vocab-info">
+                        <div class="vocab-transliteration">pneûma</div>
+                        <div class="vocab-meaning">espíritu</div>
+                        <div class="vocab-frequency">379 apariciones</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Examen (bloqueado inicialmente) -->
+       <!-- Reemplazar en semana1.html -->
+<button class="btn-take-exam" id="take-exam">
+    <i class="fas fa-play"></i> Tomar Examen
+</button>
+
+<script>
+document.getElementById('take-exam').addEventListener('click', () => {
+    window.location.href = 'examen-semana1.html';
+});
+</script>
+
+    <!-- Modal para lecciones -->
+    <div id="lesson-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title">Lección 1: El Alfabeto Griego</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body" id="modal-content">
+                <!-- Contenido cargado dinámicamente -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/progress.js"></script>
+    <script src="js/semana1.js"></script>
+</body>
+</html>

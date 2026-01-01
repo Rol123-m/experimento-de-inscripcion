@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel del Profesor - Curso de Griego Koiné</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <h1>Panel del Profesor <span>Vivos para Servir</span></h1>
+            </div>
+            <nav class="nav">
+                <a href="profesor.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                <a href="#" id="generate-reports"><i class="fas fa-file-export"></i> Generar Reportes</a>
+                <a href="index.html"><i class="fas fa-home"></i> Inicio</a>
+            </nav>
+        </header>
+
+        <div class="professor-dashboard">
+            <!-- Acceso del profesor -->
+            <div class="professor-access">
+                <h2>Acceso del Profesor</h2>
+                <div class="access-form">
+                    <input type="password" id="professor-password" placeholder="Contraseña de profesor">
+                    <button id="access-professor" class="btn-primary">
+                        <i class="fas fa-lock-open"></i> Acceder
+                    </button>
+                </div>
+            </div>
+
+            <!-- Panel de estudiantes (oculto inicialmente) -->
+            <div class="students-panel" id="students-panel" style="display: none;">
+                <h2>Estudiantes Registrados</h2>
+                <div class="students-table-container">
+                    <table class="students-table">
+                        <thead>
+                            <tr>
+                                <th>Nombre</th>
+                                <th>Email</th>
+                                <th>Semana Actual</th>
+                                <th>Lecciones Completadas</th>
+                                <th>Puntos</th>
+                                <th>Última Actividad</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="students-list">
+                            <!-- Estudiantes cargados dinámicamente -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Estadísticas generales -->
+                <div class="overall-stats">
+                    <h3>Estadísticas del Curso</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Total Estudiantes</h4>
+                                <p id="total-students">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-book"></i>
+                            <div>
+                                <h4>Lecciones Completadas</h4>
+                                <p id="total-lessons">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-star"></i>
+                            <div>
+                                <h4>Puntos Totales</h4>
+                                <p id="total-points">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-percentage"></i>
+                            <div>
+                                <h4>Progreso Promedio</h4>
+                                <p id="avg-progress">0%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exportar datos -->
+                <div class="export-section">
+                    <h3>Exportar Reportes</h3>
+                    <div class="export-options">
+                        <button id="export-json" class="btn-secondary">
+                            <i class="fas fa-file-code"></i> Exportar JSON
+                        </button>
+                        <button id="export-csv" class="btn-secondary">
+                            <i class="fas fa-file-csv"></i> Exportar CSV
+                        </button>
+                        <button id="export-summary" class="btn-secondary">
+                            <i class="fas fa-file-pdf"></i> Resumen PDF
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/profesor.js"></script>
+</body>
+</html>

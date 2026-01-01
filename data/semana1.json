@@ -1,0 +1,380 @@
+{
+  "semana": 1,
+  "titulo": "Introducción al Griego Koiné",
+  "nivel": "Griego I",
+  "descripcion": "Comienza tu viaje en el estudio del idioma del Nuevo Testamento",
+  "icono": "fas fa-language",
+  "color": "#3498db",
+  "lecciones": [
+    {
+      "id": "w1l1",
+      "numero": 1,
+      "titulo": "El Alfabeto Griego",
+      "subtitulo": "Conoce las 24 letras del alfabeto original",
+      "tipo": "teoria",
+      "duracion": "25 min",
+      "puntos": 100,
+      "bloqueado": false,
+      "completado": false,
+      "contenido": {
+        "introduccion": "El alfabeto griego es el sistema de escritura usado para el griego desde el siglo IX a.C. Es el primer alfabeto en tener símbolos distintos para vocales y consonantes, y es la base del alfabeto latino que usamos hoy.",
+        "secciones": [
+          {
+            "titulo": "Letras Mayúsculas",
+            "contenido": "El alfabeto griego tiene 24 letras. Aquí están las mayúsculas:",
+            "tabla": [
+              ["Α", "Alpha", "A", "a como en 'padre'"],
+              ["Β", "Beta", "B", "b como en 'bebé'"],
+              ["Γ", "Gamma", "G", "g suave como en 'ángel'"],
+              ["Δ", "Delta", "D", "d como en 'dedo'"],
+              ["Ε", "Épsilon", "E", "e corta como en 'elefante'"],
+              ["Ζ", "Zeta", "Z", "z como en 'zapato'"],
+              ["Η", "Eta", "Ē", "e larga como en 'rey'"],
+              ["Θ", "Theta", "Th", "th como en 'teatro'"],
+              ["Ι", "Iota", "I", "i como en 'iglesia'"],
+              ["Κ", "Kappa", "K", "k como en 'kilo'"],
+              ["Λ", "Lambda", "L", "l como en 'lago'"],
+              ["Μ", "Mu", "M", "m como en 'madre'"],
+              ["Ν", "Nu", "N", "n como en 'nube'"],
+              ["Ξ", "Xi", "X", "x como en 'éxito'"],
+              ["Ο", "Ómicron", "O", "o corta como en 'oso'"],
+              ["Π", "Pi", "P", "p como en 'padre'"],
+              ["Ρ", "Rho", "R", "r como en 'rosa'"],
+              ["Σ", "Sigma", "S", "s como en 'silla'"],
+              ["Τ", "Tau", "T", "t como en 'taza'"],
+              ["Υ", "Ípsilon", "Y", "u como en 'luna'"],
+              ["Φ", "Phi", "Ph", "f como en 'faro'"],
+              ["Χ", "Chi", "Ch", "j suave como en 'ojalá'"],
+              ["Ψ", "Psi", "Ps", "ps como en 'psicología'"],
+              ["Ω", "Omega", "Ō", "o larga como en 'ojo'"]
+            ]
+          },
+          {
+            "titulo": "Letras Minúsculas",
+            "contenido": "Las letras minúsculas se desarrollaron más tarde. Observa las diferencias:",
+            "tabla": [
+              ["α", "alpha", "a", "Primera letra del alfabeto"],
+              ["β", "beta", "b", "Segunda letra"],
+              ["γ", "gamma", "g", "Tercera letra"],
+              ["δ", "delta", "d", "Cuarta letra"],
+              ["ε", "épsilon", "e", "Quinta letra"],
+              ["ζ", "zeta", "z", "Sexta letra"],
+              ["η", "eta", "ē", "Séptima letra"],
+              ["θ", "theta", "th", "Octava letra"],
+              ["ι", "iota", "i", "Novena letra"],
+              ["κ", "kappa", "k", "Décima letra"],
+              ["λ", "lambda", "l", "Undécima letga"],
+              ["μ", "mu", "m", "Duodécima letra"],
+              ["ν", "nu", "n", "Décimotercera letra"],
+              ["ξ", "xi", "x", "Décimocuarta letra"],
+              ["ο", "ómicron", "o", "Décimoquinta letra"],
+              ["π", "pi", "p", "Décimosexta letra"],
+              ["ρ", "rho", "r", "Décimoséptima letra"],
+              ["σ/ς", "sigma", "s", "ς al final de palabra"],
+              ["τ", "tau", "t", "Décimonovena letra"],
+              ["υ", "ípsilon", "y", "Vigésima letra"],
+              ["φ", "phi", "ph", "Vigésimaprimera letra"],
+              ["χ", "chi", "ch", "Vigésimasegunda letra"],
+              ["ψ", "psi", "ps", "Vigésimatercera letra"],
+              ["ω", "omega", "ō", "Última letra del alfabeto"]
+            ]
+          },
+          {
+            "titulo": "Pronunciación del Koiné",
+            "contenido": "La pronunciación del griego koiné es diferente del griego moderno. Usamos la pronunciación erasmiana, que es la más común en estudios bíblicos.",
+            "puntos_clave": [
+              "Γ (gamma) antes de κ, γ, χ, ξ se pronuncia como 'n' (nasal)",
+              "Θ (theta) es una 't' aspirada, como 'th' en inglés 'think'",
+              "Φ (phi) es una 'p' aspirada, como 'ph' en inglés 'philosophy'",
+              "Las vocales pueden ser largas o cortas",
+              "El espíritu suave (᾿) y el espíritu áspero (῾) afectan la pronunciación inicial"
+            ]
+          }
+        ],
+        "ejercicios": [
+          {
+            "pregunta": "¿Cuántas letras tiene el alfabeto griego?",
+            "opciones": ["22", "24", "26", "28"],
+            "respuesta": 1,
+            "explicacion": "El alfabeto griego tiene exactamente 24 letras, desde Alpha (Α) hasta Omega (Ω)."
+          },
+          {
+            "pregunta": "¿Qué letra griega es la última del alfabeto?",
+            "opciones": ["Alpha", "Omega", "Sigma", "Chi"],
+            "respuesta": 1,
+            "explicacion": "Omega (Ω) es la última letra del alfabeto griego, como lo indica su nombre que significa 'gran O'."
+          },
+          {
+            "pregunta": "¿Cómo se pronuncia la letra Θ (theta)?",
+            "opciones": ["Como 't'", "Como 'th' en 'think'", "Como 'd'", "Como 's'"],
+            "respuesta": 1,
+            "explicacion": "Theta se pronuncia como 'th' sorda, similar al inglés 'think' o español 'teatro'."
+          }
+        ]
+      },
+      "recursos": [
+        {
+          "tipo": "video",
+          "titulo": "Pronunciación del Alfabeto",
+          "url": "https://www.youtube.com/embed/3MgSiq71NXQ",
+          "duracion": "5:32"
+        },
+        {
+          "tipo": "pdf",
+          "titulo": "Guía del Alfabeto",
+          "url": "#",
+          "descripcion": "PDF descargable con el alfabeto completo"
+        }
+      ]
+    },
+    {
+      "id": "w1l2",
+      "numero": 2,
+      "titulo": "Primeras Palabras en Griego",
+      "subtitulo": "Aprende vocabulario básico del Nuevo Testamento",
+      "tipo": "vocabulario",
+      "duracion": "20 min",
+      "puntos": 80,
+      "bloqueado": true,
+      "completado": false,
+      "contenido": {
+        "introduccion": "Comencemos con algunas de las palabras más importantes del Nuevo Testamento. Estas palabras aparecen cientos de veces y son fundamentales para entender el texto bíblico.",
+        "vocabulario": [
+          {
+            "griego": "θεός",
+            "transliteracion": "theós",
+            "pronunciacion": "ze-ÓS",
+            "significado": "Dios",
+            "referencias": ["Juan 1:1", "Romanos 1:1"],
+            "notas": "Aparece 1.317 veces en el NT"
+          },
+          {
+            "griego": "κύριος",
+            "transliteracion": "kýrios",
+            "pronunciacion": "KÍ-ri-os",
+            "significado": "Señor, amo",
+            "referencias": ["Mateo 7:21", "Filipenses 2:11"],
+            "notas": "Título usado para Jesús y Dios"
+          },
+          {
+            "griego": "Ἰησοῦς",
+            "transliteracion": "Iēsoûs",
+            "pronunciacion": "ie-SÚS",
+            "significado": "Jesús",
+            "referencias": ["Mateo 1:21", "Hechos 4:12"],
+            "notas": "Forma griega del hebreo 'Yeshúa'"
+          },
+          {
+            "griego": "Χριστός",
+            "transliteracion": "Christós",
+            "pronunciacion": "jris-TÓS",
+            "significado": "Ungido, Mesías",
+            "referencias": ["Mateo 16:16", "Hechos 2:36"],
+            "notas": "Traducido como 'Cristo'"
+          },
+          {
+            "griego": "πνεῦμα",
+            "transliteracion": "pneûma",
+            "pronunciacion": "PNÉU-ma",
+            "significado": "espíritu, viento, aliento",
+            "referencias": ["Juan 3:8", "Hechos 2:4"],
+            "notas": "Espíritu Santo o espíritu humano"
+          },
+          {
+            "griego": "λόγος",
+            "transliteracion": "lógos",
+            "pronunciacion": "LÓ-gos",
+            "significado": "palabra, discurso, verbo",
+            "referencias": ["Juan 1:1", "Hebreos 4:12"],
+            "notas": "Título cristológico en Juan 1:1"
+          },
+          {
+            "griego": "ἀγάπη",
+            "transliteracion": "agápē",
+            "pronunciacion": "a-GÁ-pe",
+            "significado": "amor, caridad",
+            "referencias": ["1 Corintios 13:13", "1 Juan 4:8"],
+            "notas": "Amor incondicional, divino"
+          },
+          {
+            "griego": "πίστις",
+            "transliteracion": "pístis",
+            "pronunciacion": "PÍS-tis",
+            "significado": "fe, confianza, fidelidad",
+            "referencias": ["Romanos 1:17", "Hebreos 11:1"],
+            "notas": "Concepto central en Pablo"
+          }
+        ],
+        "ejercicios": [
+          {
+            "pregunta": "¿Qué palabra griega significa 'Dios'?",
+            "opciones": ["κύριος", "θεός", "Ἰησοῦς", "πνεῦμα"],
+            "respuesta": 1,
+            "explicacion": "θεός (theós) significa 'Dios'. Aparece más de 1.300 veces en el NT."
+          },
+          {
+            "pregunta": "¿Cómo se dice 'amor' en griego koiné?",
+            "opciones": ["λόγος", "πίστις", "ἀγάπη", "χάρις"],
+            "respuesta": 2,
+            "explicacion": "ἀγάπη (agápē) es el amor divino e incondicional."
+          },
+          {
+            "tipo": "emparejamiento",
+            "instrucciones": "Empareja cada palabra griega con su significado",
+            "pares": [
+              ["κύριος", "Señor"],
+              ["πνεῦμα", "espíritu"],
+              ["πίστις", "fe"],
+              ["λόγος", "palabra"]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "w1l3",
+      "numero": 3,
+      "titulo": "Juan 1:1 en Griego Original",
+      "subtitulo": "Tu primer versículo bíblico en griego",
+      "tipo": "practica",
+      "duracion": "30 min",
+      "puntos": 120,
+      "bloqueado": true,
+      "completado": false,
+      "contenido": {
+        "introduccion": "Ahora leeremos uno de los versículos más importantes del Nuevo Testamento en su idioma original. Juan 1:1 es fundamental para la cristología y contiene varias palabras clave que ya hemos aprendido.",
+        "versiculo": {
+          "griego": "Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.",
+          "transliteracion": "En archḕ ēn ho lógos, kaì ho lógos ēn pròs tòn theón, kaì theòs ēn ho lógos.",
+          "traduccion": "En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.",
+          "analisis": [
+            {
+              "palabra": "Ἐν",
+              "significado": "en",
+              "funcion": "preposición",
+              "notas": "Indica ubicación o tiempo"
+            },
+            {
+              "palabra": "ἀρχῇ",
+              "significado": "principio",
+              "funcion": "sustantivo femenino dativo",
+              "notas": "De archḗ - comienzo, origen"
+            },
+            {
+              "palabra": "ἦν",
+              "significado": "era",
+              "funcion": "verbo imperfecto 3ra persona",
+              "notas": "De eimí - ser, existir"
+            },
+            {
+              "palabra": "ὁ",
+              "significado": "el",
+              "funcion": "artículo definido masculino",
+              "notas": "Indica sustantivo definido"
+            },
+            {
+              "palabra": "λόγος",
+              "significado": "palabra, verbo",
+              "funcion": "sustantivo masculino nominativo",
+              "notas": "Concepto filosófico importante"
+            }
+          ]
+        },
+        "explicacion": "Este versículo establece la preexistencia y divinidad de Cristo (el Logos). Nota cómo el artículo definido 'ὁ' marca a λόγος como sujeto específico, mientras que θεός aparece sin artículo en la última cláusula, indicando naturaleza divina más que identidad específica.",
+        "ejercicios": [
+          {
+            "pregunta": "¿Qué palabra griega se traduce como 'Verbo' en Juan 1:1?",
+            "opciones": ["θεός", "ἀρχῇ", "λόγος", "ἦν"],
+            "respuesta": 2,
+            "explicacion": "λόγος (lógos) se traduce tradicionalmente como 'Verbo' en este contexto."
+          },
+          {
+            "pregunta": "¿Cómo comienza Juan 1:1 en griego?",
+            "opciones": ["Ἐν ἀρχῇ", "Καὶ θεὸς", "Ὁ λόγος", "Πρὸς τὸν θεόν"],
+            "respuesta": 0,
+            "explicacion": "El versículo comienza con Ἐν ἀρχῇ (En el principio)."
+          },
+          {
+            "tipo": "traduccion",
+            "texto_griego": "καὶ ὁ λόγος ἦν πρὸς τὸν θεόν",
+            "opciones": [
+              "y el Verbo era con Dios",
+              "y Dios era el Verbo",
+              "en el principio era el Verbo",
+              "el Verbo era Dios"
+            ],
+            "respuesta": 0
+          }
+        ]
+      }
+    }
+  ],
+  "juego": {
+    "id": "w1g1",
+    "titulo": "Memoria del Alfabeto",
+    "tipo": "memoria",
+    "descripcion": "Encuentra las parejas de letras griegas y sus nombres",
+    "puntos": 150,
+    "cartas": [
+      {"letra": "Α", "nombre": "Alpha", "sonido": "alpha.mp3"},
+      {"letra": "Β", "nombre": "Beta", "sonido": "beta.mp3"},
+      {"letra": "Γ", "nombre": "Gamma", "sonido": "gamma.mp3"},
+      {"letra": "Δ", "nombre": "Delta", "sonido": "delta.mp3"},
+      {"letra": "Ε", "nombre": "Épsilon", "sonido": "epsilon.mp3"},
+      {"letra": "Ζ", "nombre": "Zeta", "sonido": "zeta.mp3"},
+      {"letra": "Η", "nombre": "Eta", "sonido": "eta.mp3"},
+      {"letra": "Θ", "nombre": "Theta", "sonido": "theta.mp3"}
+    ]
+  },
+  "vocabulario": {
+    "titulo": "Vocabulario Semana 1",
+    "palabras": [
+      {
+        "griego": "θεός",
+        "transliteracion": "theós",
+        "significado": "Dios",
+        "categoria": "sustantivo",
+        "frecuencia": 1317,
+        "ejemplo": "θεὸς ἀγάπη ἐστίν (Dios es amor)"
+      },
+      {
+        "griego": "κύριος",
+        "transliteracion": "kýrios",
+        "significado": "Señor",
+        "categoria": "sustantivo",
+        "frecuencia": 717,
+        "ejemplo": "Κύριος Ἰησοῦς Χριστός (Señor Jesucristo)"
+      },
+      {
+        "griego": "λόγος",
+        "transliteracion": "lógos",
+        "significado": "palabra, verbo",
+        "categoria": "sustantivo",
+        "frecuencia": 330,
+        "ejemplo": "ὁ λόγος τοῦ θεοῦ (la palabra de Dios)"
+      },
+      {
+        "griego": "πνεῦμα",
+        "transliteracion": "pneûma",
+        "significado": "espíritu",
+        "categoria": "sustantivo",
+        "frecuencia": 379,
+        "ejemplo": "πνεῦμα ἅγιον (Espíritu Santo)"
+      },
+      {
+        "griego": "ἀγάπη",
+        "transliteracion": "agápē",
+        "significado": "amor",
+        "categoria": "sustantivo",
+        "frecuencia": 116,
+        "ejemplo": "ἡ ἀγάπη τοῦ θεοῦ (el amor de Dios)"
+      }
+    ]
+  },
+  "examen": {
+    "disponible": false,
+    "puntos": 200,
+    "preguntas": 10,
+    "requisito": "Completar las 3 lecciones y el juego"
+  }
+}

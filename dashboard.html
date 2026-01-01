@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Progreso - Curso de Griego Koiné</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header con usuario -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-book-bible"></i>
+                <h1>Mi Progreso <span>Curso de Griego Koiné</span></h1>
+            </div>
+            <nav class="nav">
+                <a href="dashboard.html"><i class="fas fa-home"></i> Inicio</a>
+                <a href="curso.html"><i class="fas fa-book-open"></i> Curso</a>
+                <a href="#" id="user-menu">
+                    <i class="fas fa-user-circle"></i>
+                    <span id="user-name"></span>
+                </a>
+                <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Salir</a>
+            </nav>
+        </header>
+
+        <!-- Estadísticas Rápidas -->
+        <section class="quick-stats">
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-calendar-check"></i>
+                </div>
+                <div class="stat-info">
+                    <h3>Semana Actual</h3>
+                    <p id="current-week">1</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="stat-info">
+                    <h3>Puntos Totales</h3>
+                    <p id="total-points">0</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <div class="stat-info">
+                    <h3>Insignias</h3>
+                    <p id="badges-count">0</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-percentage"></i>
+                </div>
+                <div class="stat-info">
+                    <h3>Progreso Total</h3>
+                    <p id="progress-percentage">0%</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progreso Semanal -->
+        <section class="weekly-progress">
+            <h2>Tu Camino de Aprendizaje</h2>
+            <div class="progress-path" id="progress-path">
+
+                <!-- En dashboard.html, en la sección de progreso semanal -->
+<a href="semana1.html" class="week-link">
+    <div class="week-card week-1">
+        <h3>Semana 1</h3>
+        <p>Introducción al Griego Koiné</p>
+        <span class="week-status unlocked">Disponible</span>
+    </div>
+</a>
+                <!-- El camino se generará dinámicamente con JavaScript -->
+            </div>
+        </section>
+
+        <!-- Lecciones Recientes -->
+        <section class="recent-lessons">
+            <h2>Lecciones Recientes</h2>
+            <div class="lessons-grid" id="recent-lessons">
+                <!-- Lecciones se cargarán dinámicamente -->
+            </div>
+            <a href="curso.html" class="btn-primary">
+                <i class="fas fa-arrow-right"></i> Continuar Aprendiendo
+            </a>
+        </section>
+
+        <!-- Próximos Desafíos -->
+        <section class="upcoming-challenges">
+            <h2>Próximos Desafíos</h2>
+            <div class="challenges-grid">
+                <div class="challenge-card">
+                    <i class="fas fa-gamepad"></i>
+                    <h3>Juego de Vocabulario</h3>
+                    <p>Practica las palabras aprendidas esta semana</p>
+                    <button class="btn-secondary" data-game="vocabulary">
+                        <i class="fas fa-play"></i> Jugar
+                    </button>
+                </div>
+                <div class="challenge-card">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>Ejercicio de Gramática</h3>
+                    <p>Refuerza los conceptos gramaticales</p>
+                    <button class="btn-secondary" data-game="grammar">
+                        <i class="fas fa-play"></i> Practicar
+                    </button>
+                </div>
+                <div class="challenge-card">
+                    <i class="fas fa-microphone"></i>
+                    <h3>Práctica de Pronunciación</h3>
+                    <p>Mejora tu pronunciación del griego</p>
+                    <button class="btn-secondary" data-game="pronunciation">
+                        <i class="fas fa-play"></i> Empezar
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Insignias -->
+        <section class="badges-section">
+            <h2>Tus Insignias</h2>
+            <div class="badges-grid" id="badges-grid">
+                <!-- Insignias se cargarán dinámicamente -->
+            </div>
+        </section>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/progress.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
